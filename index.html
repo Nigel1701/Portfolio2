@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Constellation Portfolio</title>
+
+  <!-- Smooch Sans font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#home" class="skip">Skip to content</a>
+
+  <header id="top">
+    <a href="#home" class="logo">Portfolio</a>
+
+    <!-- button instead of div for accessibility -->
+    <button class="toggle" aria-label="Toggle navigation"
+            aria-expanded="false" aria-controls="nav"></button>
+
+    <nav id="nav" aria-label="Primary">
+      <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <!-- Hero -->
+  <section id="home" class="overlay hero" aria-label="Introduction">
+    <div class="card reveal">
+      <h1 class="reveal typewriter-auto">Hi, my name is <span class="name">Nigel</span></h1>
+      <p class="reveal typewriter-auto2">I am a Web <span class="web matrix">DEVELOPER</span></p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-label="About me">
+    <div class="container">
+      <h2 class="reveal">About</h2>
+      <div class="card reveal" style="text-align:left">
+        <p class="reveal">
+          I build sleek, responsive interfaces and playful interactions. I enjoy performance tuning,
+          accessible design, and turning complex problems into delightful, discoverable UIs.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" aria-label="Skills">
+    <div class="container">
+      <h2 class="reveal">Skills</h2>
+      <div class="grid">
+        <div class="tile reveal slide">HTML • CSS • JavaScript</div>
+        <div class="tile reveal slide2">React • Next.js</div>
+        <div class="tile reveal slide3">Node • Express</div>
+        <!-- <div class="tile reveal slide">UI/UX • Accessibility</div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section id="work" aria-label="Work">
+    <div class="container">
+      <h2 class="reveal">Work</h2>
+      <div class="grid">
+        <div class="tile reveal slide"><!--Project A — Interactive data viz--> <a href=""></a>Bible reader app</div>
+        <div class="tile reveal slide2">Project B — E-commerce UI kit</div>
+        <div class="tile reveal slide3">Project C — Portfolio generator</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-label="Contact">
+    <div class="container">
+      <h2 class="reveal">Contact</h2>
+      <div class="card reveal" style="text-align:left">
+        <p class="reveal">Say hi at <a href="mailto:you@example.com">coldcity333@yahoo.co.uk</a> or DM me on <a href="#">Twitter</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Optional starfield tuning chip; set display:block in CSS to show -->
+  <div class="settings" title="Tweak how reactive the stars feel">
+    <label>Stars <input id="starCountInput" type="number" min="50" max="2000" step="10"></label>
+    <label>Lines <input id="lineDistInput" type="number" min="20" max="400" step="5"></label>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
